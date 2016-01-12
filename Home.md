@@ -7,7 +7,7 @@ complex directed graphs. As graph rendering engine http://www.graphviz.org/ is u
 
 ## Installation
 
-Just download the release and unzip. Then either copy Blade.GraphViz.Viewer.xaml to the location where you have your graph files or edit the one from the release and adjust the "DotToolsPath" to the bin directory of your local GraphViz installation.
+Just download the release and unzip. Then either copy Plainion.GraphViz.Viewer.xaml to the location where you have your graph files or edit the one from the release and adjust the "DotToolsPath" to the bin directory of your local GraphViz installation.
  (if you dont have GraphViz installed yet - download it from: http://www.graphviz.org/)
 
 ## Usage
