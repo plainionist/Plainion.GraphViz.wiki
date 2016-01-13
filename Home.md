@@ -13,9 +13,9 @@ see ![ReadMe](README.md)
 
 ![](wiki/Screenshots/Viewer-main.png)
 
-![](/ronin4net/Plainion.GraphViz/wiki/Screenshots/Viewer-filter.png)
+![](wiki/Screenshots/Viewer-filter.png)
 
-![](/ronin4net/Plainion.GraphViz/wiki/Screenshots/Viewer-context.png)
+![](wiki/Screenshots/Viewer-context.png)
 
 
 
