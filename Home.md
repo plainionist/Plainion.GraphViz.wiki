@@ -11,7 +11,7 @@ see ![ReadMe](Plainion.GraphViz/blob/master/README.md)
 
 ## Screenshots
 
-![](Plainion.GraphViz/wiki/Screenshots/Viewer-main.png)
+![](Screenshots/Viewer-main.png)
 
 ![](/ronin4net/Plainion.GraphViz/wiki/Screenshots/Viewer-filter.png)
 
