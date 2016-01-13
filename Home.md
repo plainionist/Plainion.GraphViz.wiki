@@ -8,6 +8,7 @@ complex directed graphs. As graph rendering engine http://www.graphviz.org/ is u
 ## Installation & Basic Usage
 
 see README.md
+![](tree/master/Screenshots/Viewer-main.png)
 
 ## Screenshots
 
