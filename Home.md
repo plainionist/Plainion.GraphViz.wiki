@@ -7,11 +7,11 @@ complex directed graphs. As graph rendering engine http://www.graphviz.org/ is u
 
 ## Installation & Basic Usage
 
-see ![ReadMe](../Plainion.GraphViz/blob/master/README.md)
+see ![ReadMe](Plainion.GraphViz/blob/master/README.md)
 
 ## Screenshots
 
-![](/ronin4net/Plainion.GraphViz/wiki/Screenshots/Viewer-main.png)
+![](Plainion.GraphViz/wiki/Screenshots/Viewer-main.png)
 
 ![](/ronin4net/Plainion.GraphViz/wiki/Screenshots/Viewer-filter.png)
 
